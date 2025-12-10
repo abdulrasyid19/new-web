@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya | Deploy ke DeployAja.id</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo animate-on-scroll" data-animation="fade-down">
+                <i class="fas fa-rocket"></i>
+                <span>DeployAja.id</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Layanan</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link">Portofolio</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content animate-on-scroll" data-animation="zoom-in">
+            <h1 class="hero-title">Website Siap Deploy ke <span class="highlight">DeployAja.id</span></h1>
+            <p class="hero-subtitle">Website ini sudah dikemas dengan Docker dan siap untuk deployment otomatis.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">Lihat Portofolio</a>
+                <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-image animate-on-scroll" data-animation="slide-left">
+            <div class="floating-container">
+                <i class="fas fa-server"></i>
+                <i class="fas fa-docker"></i>
+                <i class="fas fa-cloud"></i>
+                <i class="fas fa-code"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <h2 class="section-title animate-on-scroll" data-animation="fade-up">Tentang Website Ini</h2>
+        <div class="about-content">
+            <div class="about-text animate-on-scroll" data-animation="slide-right">
+                <h3>Dibangun dengan Teknologi Modern</h3>
+                <p>Website ini dikembangkan dengan HTML, CSS, dan JavaScript murni, kemudian dikemas menggunakan Docker untuk deployment yang mudah.</p>
+                <p>Dengan konfigurasi Nginx sebagai web server, website ini dapat dengan mudah di-deploy ke platform seperti DeployAja.id.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                    <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                    <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                    <span class="tech-tag"><i class="fab fa-docker"></i> Docker</span>
+                    <span class="tech-tag"><i class="fas fa-server"></i> Nginx</span>
+                </div>
+            </div>
+            <div class="about-image animate-on-scroll" data-animation="slide-left">
+                <div class="about-card">
+                    <div class="card-header">
+                        <h4><i class="fas fa-cogs"></i> Docker Configuration</h4>
+                    </div>
+                    <div class="card-content">
+                        <pre><code>FROM nginx:alpine
+COPY . /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <h2 class="section-title animate-on-scroll" data-animation="fade-up">Layanan Deployment</h2>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll" data-animation="flip-up">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-description">Pembuatan website responsif dengan teknologi terbaru untuk pengalaman pengguna yang optimal.</p>
+            </div>
+            <div class="service-card animate-on-scroll" data-animation="flip-up" data-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-docker"></i>
+                </div>
+                <h3 class="service-title">Docker Containerization</h3>
+                <p class="service-description">Pengemasan aplikasi ke dalam container Docker untuk konsistensi di berbagai lingkungan.</p>
+            </div>
+            <div class="service-card animate-on-scroll" data-animation="flip-up" data-delay="200">
+                <div class="service-icon">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                </div>
+                <h3 class="service-title">Cloud Deployment</h3>
+                <p class="service-description">Deployment otomatis ke platform cloud seperti DeployAja.id dengan konfigurasi CI/CD.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <h2 class="section-title animate-on-scroll" data-animation="fade-up">Portofolio Projek</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item animate-on-scroll" data-animation="zoom-in">
+                <div class="portfolio-image">
+                    <div class="image-placeholder web1">
+                        <span>Website E-commerce</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3 class="portfolio-title">Toko Online</h3>
+                    <p class="portfolio-description">Website e-commerce dengan sistem pembayaran terintegrasi dan dashboard admin.</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll" data-animation="zoom-in" data-delay="100">
+                <div class="portfolio-image">
+                    <div class="image-placeholder web2">
+                        <span>Company Profile</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3 class="portfolio-title">Company Profile</h3>
+                    <p class="portfolio-description">Website profil perusahaan dengan desain modern dan fitur konten yang dinamis.</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll" data-animation="zoom-in" data-delay="200">
+                <div class="portfolio-image">
+                    <div class="image-placeholder web3">
+                        <span>Dashboard Analytics</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3 class="portfolio-title">Dashboard Analytics</h3>
+                    <p class="portfolio-description">Dashboard interaktif untuk visualisasi data dengan chart dan grafik real-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <h2 class="section-title animate-on-scroll" data-animation="fade-up">Hubungi Saya</h2>
+        <div class="contact-container">
+            <div class="contact-info animate-on-scroll" data-animation="slide-right">
+                <h3>Informasi Kontak</h3>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>hello@deployaja.id</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+62 812 3456 7890</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Jakarta, Indonesia</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-form animate-on-scroll" data-animation="slide-left">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-rocket"></i>
+                <span>DeployAja.id</span>
+            </div>
+            <p class="footer-text">Website ini siap di-deploy menggunakan Docker ke platform DeployAja.id</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#services">Layanan</a>
+                <a href="#portfolio">Portofolio</a>
+                <a href="#contact">Kontak</a>
+            </div>
+            <div class="deploy-status">
+                <div class="status-indicator"></div>
+                <span>Status: Siap Deploy</span>
+            </div>
+            <p class="copyright">© 2023 Website Docker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Notification -->
+    <div id="notification" class="notification">
+        <p>Pesan terkirim! Terima kasih telah menghubungi kami.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
